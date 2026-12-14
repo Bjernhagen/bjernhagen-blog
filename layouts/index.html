@@ -11,16 +11,25 @@
 
 <section class="post-grid-section">
   <h2 class="section-heading">Senaste inläggen</h2>
-  {{ $posts := where site.RegularPages "Type" "in" (slice "resor" "tankar" "projekt") }}
-  {{ $posts = $posts.ByDate.Reverse }}
-  {{ if $posts }}
-  <div class="post-grid">
-    {{ range $posts }}
-    {{ partial "postcard.html" . }}
+  <div class="stack-grid">
+    {{ range slice "resor" "tankar" "projekt" }}
+    {{ $section := . }}
+    {{ $posts := (where site.RegularPages "Section" $section).ByDate.Reverse }}
+    {{ $count := len $posts }}
+    {{ $depth := cond (gt $count 2) 2 (cond (gt $count 1) 1 0) }}
+    <div class="stack-column">
+      <div class="stack stack-depth-{{ $depth }} stack-{{ $section }}">
+        {{ with index $posts 0 }}
+        {{ partial "postcard.html" . }}
+        {{ else }}
+        <p class="empty-state">Inga inlägg än.</p>
+        {{ end }}
+      </div>
+      <a class="stack-more" href="{{ printf "/%s/" $section | relURL }}">
+        {{ $count }} inlägg i {{ $section | humanize }} · Visa alla →
+      </a>
+    </div>
     {{ end }}
   </div>
-  {{ else }}
-  <p class="empty-state">Inga inlägg än. Kom tillbaka snart!</p>
-  {{ end }}
 </section>
 {{ end }}
