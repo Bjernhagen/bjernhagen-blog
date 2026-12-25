@@ -93,6 +93,8 @@ Och där stod den!
 
 En stadig, vacker och riktigt köttig aladåb. Köttbitarna hölls samman av den naturliga gelén och grönsakerna gav både färg och smak.
 
+![Aladåben från sidan, med kött, morot och rotselleri i gelén](/images/tankar-aladab-sidan.jpg)
+
 Precis som jag hade hoppats.
 
 ## En svensk aladåb möter Polen
