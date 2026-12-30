@@ -19,7 +19,7 @@
     <li class="archive-entry">
       <span class="archive-date">{{ partial "svdatum-kort.html" .Date }}</span>
       <a href="{{ .RelPermalink }}" class="archive-title">{{ .Title }}</a>
-      <span class="badge badge-{{ .Section }} badge-small">{{ .Section | humanize }}</span>
+      <span class="badge badge-{{ .Section }} badge-small">{{ partial "kategorinamn.html" .Section }}</span>
     </li>
     {{ end }}
   </ul>

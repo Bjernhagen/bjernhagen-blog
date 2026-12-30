@@ -1,7 +1,7 @@
 ---
 title: "Om att sakta ner"
 date: 2026-05-02
-category: "Tankar"
+category: "Betraktelser"
 hero: "/images/tankar-langsamhet.svg"
 description: "Några tankar om varför långsamhet ofta är den snabbaste vägen framåt."
 draft: false

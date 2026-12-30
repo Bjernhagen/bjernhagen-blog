@@ -1,7 +1,7 @@
 ---
 title: "Att minnas tillsammans"
 date: 2026-10-31
-category: "Tankar"
+category: "Betraktelser"
 hero: ""
 description: "En krönika om döden och sorgen fick mig att inse att minnen blir starkare när man delar dem."
 draft: false

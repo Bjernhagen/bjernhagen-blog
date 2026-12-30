@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="post">
   <div class="post-header">
-    <span class="badge badge-{{ .Section }}"><a href="{{ .Section | relURL }}">{{ .Section | humanize }}</a></span>
+    <span class="badge badge-{{ .Section }}"><a href="{{ .Section | relURL }}">{{ partial "kategorinamn.html" .Section }}</a></span>
     <h1 class="post-title">{{ .Title }}</h1>
     <p class="post-meta">Publicerad {{ partial "svdatum.html" .Date }}{{ if .Params.author }} av {{ .Params.author }}{{ end }}</p>
   </div>
@@ -20,7 +20,7 @@
     </a>
     {{ end }}
     {{ end }}
-    <a class="back-link" href="{{ .Section | relURL }}">← Tillbaka till {{ .Section | humanize }}</a>
+    <a class="back-link" href="{{ .Section | relURL }}">← Tillbaka till {{ partial "kategorinamn.html" .Section }}</a>
   </div>
 </article>
 {{ end }}

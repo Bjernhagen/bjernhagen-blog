@@ -20,7 +20,7 @@ Jag ville ha något som:
 
 ## Struktur
 
-Bloggen har tre kategorier — **Resor**, **Tankar** och **Projekt** — som var sin egen sektion i innehållsmappen. Varje inlägg är en Markdown-fil med metadata i toppen (titel, datum, kategori och en hero-bild).
+Bloggen har tre kategorier — **Resor**, **Betraktelser** och **Projekt** — som var sin egen sektion i innehållsmappen. Varje inlägg är en Markdown-fil med metadata i toppen (titel, datum, kategori och en hero-bild).
 
 ## Design
 

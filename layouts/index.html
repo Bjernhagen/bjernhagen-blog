@@ -4,7 +4,7 @@
   <p class="hero-tagline">{{ site.Params.tagline }}</p>
   <div class="hero-categories">
     <a href="{{ "/resor/" | relURL }}" class="pill pill-resor">Resor</a>
-    <a href="{{ "/tankar/" | relURL }}" class="pill pill-tankar">Tankar</a>
+    <a href="{{ "/tankar/" | relURL }}" class="pill pill-tankar">Betraktelser</a>
     <a href="{{ "/projekt/" | relURL }}" class="pill pill-projekt">Projekt</a>
   </div>
 </section>
@@ -26,7 +26,7 @@
         {{ end }}
       </div>
       <a class="stack-more" href="{{ printf "/%s/" $section | relURL }}">
-        {{ $count }} inlägg i {{ $section | humanize }} · Visa alla →
+        {{ $count }} inlägg i {{ partial "kategorinamn.html" $section }} · Visa alla →
       </a>
     </div>
     {{ end }}

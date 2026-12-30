@@ -5,7 +5,7 @@
     <div class="card-hero" style="background-image:url('{{ . | relURL }}');"></div>
     {{ end }}
     <div class="card-body">
-      <span class="badge badge-{{ $p.Section }}">{{ $p.Section | humanize }}</span>
+      <span class="badge badge-{{ $p.Section }}">{{ partial "kategorinamn.html" $p.Section }}</span>
       <h3 class="card-title">{{ $p.Title }}</h3>
       <p class="card-date">{{ partial "svdatum.html" $p.Date }}</p>
       {{ if $p.Description }}

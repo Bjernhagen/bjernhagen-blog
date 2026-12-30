@@ -1,7 +1,7 @@
 ---
 title: "Vem är rädd för gelé?"
 date: 2026-12-25
-category: "Tankar"
+category: "Betraktelser"
 hero: "/images/tankar-aladab-hero.jpg"
 description: "En orörd grönsaksaladåb för trettio år sedan, en fläskaladåb på vedspisen i dag och frågan varför vi äter geléhallon men ratar gelé i maten."
 draft: false

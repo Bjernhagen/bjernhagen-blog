@@ -1,6 +1,6 @@
 # bjernhagen.se
 
-Personlig blogg byggd med [Hugo](https://gohugo.io/), med kategorierna **Resor**, **Tankar** och **Projekt**. Lila gradient-design, vita inläggskort, RSS-feed och redo för deployment på Netlify.
+Personlig blogg byggd med [Hugo](https://gohugo.io/), med kategorierna **Resor**, **Betraktelser** och **Projekt**. Lila gradient-design, vita inläggskort, RSS-feed och redo för deployment på Netlify.
 
 ## Innehåll
 
@@ -37,7 +37,7 @@ Varje inlägg är en Markdown-fil i en av de tre kategorimapparna:
 
 ```
 content/resor/     → Resor
-content/tankar/     → Tankar
+content/tankar/     → Betraktelser (mappen heter tankar)
 content/projekt/    → Projekt
 ```
 
@@ -57,7 +57,7 @@ Inläggen kan skrivas i Claude-projektet **Funderingar** och publiceras härifr�
 
 1. Skriv klart inlägget i projektet och be om en Markdown-fil med frontmatter (instruktionen nedan ligger i projektets instruktioner).
 2. Spara filen, t.ex. i Hämtade filer.
-3. Be Claude Code i den här mappen: *"Lägg in `filnamn.md` under Tankar"* (eller Resor/Projekt). Filen läggs in i rätt kategorimapp, sidan byggs för kontroll och publiceras (push till GitHub) först när du säger till.
+3. Be Claude Code i den här mappen: *"Lägg in `filnamn.md` under Betraktelser"* (eller Resor/Projekt). Filen läggs in i rätt kategorimapp, sidan byggs för kontroll och publiceras (push till GitHub) först när du säger till.
 4. Har du en bild, ange filen så komprimeras den och läggs i `static/images/`. Saknas bild kan en stiliserad SVG skapas.
 
 Den kategori du anger när du ber om publicering styr vilken mapp filen hamnar i. Datumet i frontmatter styr sorteringen, så sätt ett äldre datum för ett äldre minne.
@@ -70,7 +70,7 @@ När jag ber dig skriva klart ett blogginlägg: leverera en Markdown-fil på sve
 ---
 title: "Rubrik"
 date: ÅÅÅÅ-MM-DD
-category: "Tankar"   # Resor, Tankar eller Projekt
+category: "Betraktelser"   # Resor, Betraktelser eller Projekt
 hero: ""             # lämna tomt om bild saknas
 description: "En mening som sammanfattar inlägget"
 draft: false
@@ -100,7 +100,7 @@ draft: false
 |---------------|------------------------------------------------------------------------------|
 | `title`       | Rubriken på inlägget                                                        |
 | `date`        | Publiceringsdatum (styr sorteringen på start-, kategori- och arkivsidan)    |
-| `category`    | Visningsnamn för kategorin (bör matcha mappen: Resor, Tankar eller Projekt) |
+| `category`    | Visningsnamn för kategorin (bör matcha kategorin: Resor, Betraktelser eller Projekt) |
 | `hero`        | Sökväg till hero-bilden, t.ex. `/images/min-bild.jpg`                       |
 | `description` | Kort textrad som visas i kort och i `<meta description>`                   |
 | `draft`       | `true` döljer inlägget från publicerad sajt, `false` publicerar det         |
@@ -145,7 +145,7 @@ Länk till RSS-feeden finns i sajtens header och footer.
 ├── archetypes/          Mall som används av "hugo new"
 ├── content/
 │   ├── resor/            Inlägg i kategorin Resor
-│   ├── tankar/            Inlägg i kategorin Tankar
+│   ├── tankar/            Inlägg i kategorin Betraktelser
 │   ├── projekt/           Inlägg i kategorin Projekt
 │   └── arkiv/_index.md   Arkivsidan
 ├── layouts/               HTML-mallar (header, footer, listor, enskilda inlägg m.m.)

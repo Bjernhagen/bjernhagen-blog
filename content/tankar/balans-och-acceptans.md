@@ -1,7 +1,7 @@
 ---
 title: "Balans och acceptans"
 date: 2026-12-08
-category: "Tankar"
+category: "Betraktelser"
 hero: "/images/tankar-balans-hero.jpg"
 description: "Om att vara ganska nöjd med livet som det blev och träna för att leva hyggligt snarare än för att jaga fler år."
 draft: false

@@ -7,8 +7,8 @@ enableRobotsTXT = true
 paginate = 9
 
 [params]
-  tagline = "Resor, tankar och projekt"
-  description = "Bjernhagens personliga blogg om resor, tankar och projekt."
+  tagline = "Resor, betraktelser och projekt"
+  description = "Bjernhagens personliga blogg om resor, betraktelser och projekt."
   author = "Bjernhagen"
 
 [menu]
@@ -21,7 +21,7 @@ paginate = 9
     url = "/resor/"
     weight = 2
   [[menu.main]]
-    name = "Tankar"
+    name = "Betraktelser"
     url = "/tankar/"
     weight = 3
   [[menu.main]]
