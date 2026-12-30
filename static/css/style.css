@@ -212,11 +212,11 @@ a { color: inherit; text-decoration: none; }
 }
 .badge-small { font-size: 0.65rem; padding: 2px 8px; }
 .badge-resor { background: linear-gradient(120deg, #ff6fb5, #ff9776); }
-.badge-tankar { background: linear-gradient(120deg, #6a11cb, #8e2de2); }
+.badge-betraktelser { background: linear-gradient(120deg, #6a11cb, #8e2de2); }
 .badge-projekt { background: linear-gradient(120deg, #2193b0, #6dd5ed); }
 
 .pill-resor { border-color: #ff9776; }
-.pill-tankar { border-color: #8e2de2; }
+.pill-betraktelser { border-color: #8e2de2; }
 .pill-projekt { border-color: #6dd5ed; }
 
 .empty-state {

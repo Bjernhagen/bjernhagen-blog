@@ -19,3 +19,16 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Kategorin Tankar heter numera Betraktelser: skicka gamla länkar vidare
+[[redirects]]
+  from = "/tankar/*"
+  to = "/betraktelser/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tankar"
+  to = "/betraktelser/"
+  status = 301
+  force = true

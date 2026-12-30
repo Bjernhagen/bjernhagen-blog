@@ -37,7 +37,7 @@ Varje inlägg är en Markdown-fil i en av de tre kategorimapparna:
 
 ```
 content/resor/     → Resor
-content/tankar/     → Betraktelser (mappen heter tankar)
+content/betraktelser/ → Betraktelser
 content/projekt/    → Projekt
 ```
 
@@ -45,7 +45,7 @@ Enklast är att använda Hugos `new`-kommando, som skapar filen med rätt frontm
 
 ```bash
 hugo new resor/min-nya-resa.md
-hugo new tankar/en-ny-tanke.md
+hugo new betraktelser/en-ny-betraktelse.md
 hugo new projekt/mitt-nya-projekt.md
 ```
 
@@ -125,7 +125,7 @@ Ladda inte upp videofiler direkt i projektet — de blir för stora för Git och
 
 ## Kategorisidor och arkiv
 
-- Varje kategori har en egen sida: `/resor/`, `/tankar/` och `/projekt/` — dessa listar automatiskt alla inlägg i respektive mapp, nyast först.
+- Varje kategori har en egen sida: `/resor/`, `/betraktelser/` och `/projekt/` — dessa listar automatiskt alla inlägg i respektive mapp, nyast först.
 - `/arkiv/` visar samtliga inlägg från alla kategorier, grupperade per år.
 - Startsidan visar de senaste inläggen från alla kategorier i ett gemensamt flöde.
 
@@ -134,7 +134,7 @@ Ladda inte upp videofiler direkt i projektet — de blir för stora för Git och
 Hugo genererar RSS-feeds automatiskt:
 
 - Hela sajten: `/index.xml`
-- Per kategori: `/resor/index.xml`, `/tankar/index.xml`, `/projekt/index.xml`
+- Per kategori: `/resor/index.xml`, `/betraktelser/index.xml`, `/projekt/index.xml`
 
 Länk till RSS-feeden finns i sajtens header och footer.
 
@@ -145,7 +145,7 @@ Länk till RSS-feeden finns i sajtens header och footer.
 ├── archetypes/          Mall som används av "hugo new"
 ├── content/
 │   ├── resor/            Inlägg i kategorin Resor
-│   ├── tankar/            Inlägg i kategorin Betraktelser
+│   ├── betraktelser/      Inlägg i kategorin Betraktelser
 │   ├── projekt/           Inlägg i kategorin Projekt
 │   └── arkiv/_index.md   Arkivsidan
 ├── layouts/               HTML-mallar (header, footer, listor, enskilda inlägg m.m.)

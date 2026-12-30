@@ -22,7 +22,7 @@ paginate = 9
     weight = 2
   [[menu.main]]
     name = "Betraktelser"
-    url = "/tankar/"
+    url = "/betraktelser/"
     weight = 3
   [[menu.main]]
     name = "Projekt"

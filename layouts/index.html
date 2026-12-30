@@ -4,7 +4,7 @@
   <p class="hero-tagline">{{ site.Params.tagline }}</p>
   <div class="hero-categories">
     <a href="{{ "/resor/" | relURL }}" class="pill pill-resor">Resor</a>
-    <a href="{{ "/tankar/" | relURL }}" class="pill pill-tankar">Betraktelser</a>
+    <a href="{{ "/betraktelser/" | relURL }}" class="pill pill-betraktelser">Betraktelser</a>
     <a href="{{ "/projekt/" | relURL }}" class="pill pill-projekt">Projekt</a>
   </div>
 </section>
@@ -12,7 +12,7 @@
 <section class="post-grid-section">
   <h2 class="section-heading">Senaste inläggen</h2>
   <div class="stack-grid">
-    {{ range slice "resor" "tankar" "projekt" }}
+    {{ range slice "resor" "betraktelser" "projekt" }}
     {{ $section := . }}
     {{ $posts := (where site.RegularPages "Section" $section).ByDate.Reverse }}
     {{ $count := len $posts }}

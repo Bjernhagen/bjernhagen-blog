@@ -4,7 +4,7 @@
   <p class="page-intro">Alla inlägg samlade på ett ställe, sorterade efter datum.</p>
 </section>
 
-{{ $posts := where site.RegularPages "Type" "in" (slice "resor" "tankar" "projekt") }}
+{{ $posts := where site.RegularPages "Type" "in" (slice "resor" "betraktelser" "projekt") }}
 {{ $posts = $posts.ByDate.Reverse }}
 {{ if $posts }}
 {{ $years := slice }}
