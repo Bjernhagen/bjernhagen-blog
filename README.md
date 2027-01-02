@@ -13,6 +13,7 @@ Personlig blogg byggd med [Hugo](https://gohugo.io/), med kategorierna **Resor**
 - [Kategorisidor och arkiv](#kategorisidor-och-arkiv)
 - [RSS-feed](#rss-feed)
 - [Mappstruktur](#mappstruktur)
+- [Kommentarer](#kommentarer)
 - [Deploy till Netlify](#deploy-till-netlify)
 
 ## Kom igång lokalt
@@ -156,11 +157,18 @@ Länk till RSS-feeden finns i sajtens header och footer.
 └── netlify.toml            Deploy-inställningar för Netlify
 ```
 
+## Kommentarer
+
+Under varje inlägg finns ett kommentarsformulär (`layouts/partials/kommentar.html`) som använder Netlify Forms. Kommentarerna visas inte på sidan utan samlas i Netlify under **Forms → kommentar**, tillsammans med namn, e-post (frivilligt) och vilket inlägg det gäller. Titta även under fliken **Spam** ibland.
+
+- Formulären måste vara påslagna: **Project configuration → Forms → Enable form detection**.
+- E-postaviseringar kräver Netlify Pro. Vill man ha kommentarerna som mejl gratis kan formuläret kopplas till t.ex. Web3Forms i stället.
+
 ## Deploy till Netlify
 
 1. Pusha projektet till ett Git-repo (GitHub, GitLab eller Bitbucket).
 2. Skapa en ny site i Netlify och koppla den till repot. `netlify.toml` innehåller redan byggkommandot (`hugo --gc --minify`) och publiceringsmappen (`public`), så inga extra inställningar behövs.
-3. Under **Site settings → Domain management** i Netlify, lägg till den egna domänen `bjernhagen.se` och följ instruktionerna för att peka domänens DNS mot Netlify (antingen genom att flytta DNS till Netlify eller genom att lägga till en `CNAME`/`A`-post hos din nuvarande DNS-leverantör).
+3. Under **Project configuration → Domain management** i Netlify, lägg till den egna domänen `bjernhagen.se` och följ instruktionerna för att peka domänens DNS mot Netlify (antingen genom att flytta DNS till Netlify eller genom att lägga till en `CNAME`/`A`-post hos din nuvarande DNS-leverantör).
 4. Netlify utfärdar automatiskt ett gratis SSL-certifikat för domänen när DNS är verifierad.
 
 Varje gång du pushar ändringar till huvudgrenen bygger Netlify om och publicerar sajten automatiskt.
