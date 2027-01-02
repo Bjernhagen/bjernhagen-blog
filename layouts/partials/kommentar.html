@@ -1,0 +1,26 @@
+<section class="comment-box" id="kommentar">
+  <h2 class="comment-heading">Skriv en kommentar</h2>
+  <p class="comment-thanks" hidden>Tack för din kommentar! Den har kommit fram till mig.</p>
+  <form class="comment-form" name="kommentar" method="POST" action="{{ .RelPermalink }}?skickat=1#kommentar" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="kommentar">
+    <input type="hidden" name="inlagg" value="{{ .Title }} ({{ .Permalink }})">
+    <p class="comment-hidden"><label>Fyll inte i detta: <input name="bot-field"></label></p>
+    <p class="comment-intro">Har du något att säga om det här inlägget? Kommentaren skickas till mig och visas inte på sidan.</p>
+    <label class="comment-label">Namn
+      <input class="comment-input" type="text" name="namn" required autocomplete="name">
+    </label>
+    <label class="comment-label">E-post <span class="comment-optional">(frivilligt, om du vill ha svar)</span>
+      <input class="comment-input" type="email" name="epost" autocomplete="email">
+    </label>
+    <label class="comment-label">Kommentar
+      <textarea class="comment-input" name="kommentar" rows="5" required></textarea>
+    </label>
+    <button class="comment-button" type="submit">Skicka</button>
+  </form>
+  <script>
+    if (location.search.indexOf("skickat=1") !== -1) {
+      document.querySelector(".comment-thanks").hidden = false;
+      document.querySelector(".comment-form").hidden = true;
+    }
+  </script>
+</section>

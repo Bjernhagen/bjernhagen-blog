@@ -11,6 +11,7 @@
   <div class="post-content">
     {{ .Content }}
   </div>
+  {{ partial "kommentar.html" . }}
   <div class="post-footer">
     {{ if eq .Section "resor" }}
     {{ with .NextInSection }}
